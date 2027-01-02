@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/mohitmehra23/Mohit-s__Leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/mohitmehra23/Mohit-s__Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/mohitmehra23/Mohit-s__Leetcode/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/mohitmehra23/Mohit-s__Leetcode/tree/master/0283-move-zeroes) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/mohitmehra23/Mohit-s__Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/mohitmehra23/Mohit-s__Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/mohitmehra23/Mohit-s__Leetcode/tree/master/0643-maximum-average-subarray-i) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mohitmehra23/Mohit-s__Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/mohitmehra23/Mohit-s__Leetcode/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/mohitmehra23/Mohit-s__Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/mohitmehra23/Mohit-s__Leetcode/tree/master/0344-reverse-string) |
 ## Divide and Conquer
 |  |
